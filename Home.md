@@ -15,5 +15,5 @@ The application should make it possible to create a map in which there are (imag
 
 >Language and platform implementation
 
-The application is developed in language Java/HTML5/Javascript and is implemented in Android studio development 2.2.2
+The application is developed in language Java/HTML5/Javascript and is implemented in Android Studio Development 2.2.2
 
