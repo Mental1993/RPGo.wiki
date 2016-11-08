@@ -13,4 +13,7 @@ The application should make it possible to create a map in which there are (imag
 Τhe system should support the creation of at least one character that represents the player. the character should be able to have some properties that change depending on the progress of the project (for example riddle solving or found items.
 Τhe game user should be able to give instructions to the user in text form.For exmple:**Open chest with knife** or **Use hammer to break glass**.
 
+>Language and platform implementation
+
+The application is developed in language Java/HTML5/Javascript and is implemented in Android studio development 2.2.2
 
