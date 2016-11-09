@@ -11,7 +11,7 @@ The application should be able to create a map. Inside there will be digital obj
 >About user
 
 Τhe system should support the creation of at least one character that represents the player. The character should be able to have some properties that change depending on the progress of the game (for example riddle solving or found items.
-Τhe game user should be able to give instructions to the character in text form. For exmple:**Open chest with knife** or **Use hammer to break glass**.
+Τhe game user should be able to give instructions to the character in text form. For exmple:_**Open chest with knife**_ or _**Use hammer to break glass**_.
 
 >Language and platform implementation
 
